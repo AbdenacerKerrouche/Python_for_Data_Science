@@ -71,30 +71,6 @@ All datasets are real unless stated otherwise. Credits belong to their original 
 | Nobel Prize laureates | Homework 2 | Laureates from 1901 onward, by category, country and year |
 | [Adult Census Income](https://archive.ics.uci.edu/dataset/2/adult) | Session 7 | 1994 US census records from the UCI Machine Learning Repository |
 
-## Getting started
-
-**Option 1: run locally**
-
-```bash
-git clone https://github.com/<your-username>/<repository-name>.git
-cd <repository-name>
-
-python -m venv .venv
-source .venv/bin/activate        # Windows: .venv\Scripts\activate
-
-pip install numpy pandas matplotlib seaborn scikit-learn jupyter
-jupyter notebook
-```
-
-**Option 2: Google Colab.** Upload a notebook and its data file from the session folder, then run the cells from top to bottom.
-
-Check your setup with:
-
-```python
-import sys, numpy, pandas, matplotlib, seaborn, sklearn
-print(sys.version)
-```
-
 ## Teaching approach and course policy
 
 - **Practice first.** Most of each session is spent working on real data, not listening.
