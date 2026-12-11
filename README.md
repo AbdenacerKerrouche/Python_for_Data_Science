@@ -45,7 +45,6 @@ By the end of the course, students can:
 ## Repository structure
 
 ```text
-.
 ├── Homework 1
 ├── Homework 2
 ├── Session 1
@@ -55,7 +54,7 @@ By the end of the course, students can:
 ├── Session 5
 ├── Session 6
 ├── Session 7
-├── Session 8 (Final Exam)
+└── Session 8 (Final Exam)
 ```
 
 Each folder contains the material for that session or assignment: slides, notebooks or exercise sheets, and the data files needed to run them.
