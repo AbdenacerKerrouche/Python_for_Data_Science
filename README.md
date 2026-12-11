@@ -38,7 +38,7 @@ By the end of the course, students can:
 | **5** | Exploratory data analysis | EDA from one variable to many, advanced Matplotlib, Seaborn | Netflix titles |
 | **6** | Feature engineering | Dates, binning, encoding, scaling, transformations, ratios, aggregation, text features, leakage | Examples |
 | **7** | Modelling and full project | Train/test split, baseline, logistic regression, decision trees, evaluation, an end-to-end project | Adult Census Income |
-| **8** | Final exam | Individual practical exam on an unseen dataset |  |
+| **8** | Final exam | Individual practical exam on an unseen dataset | Hotel bookings |
 | **Homework 1** | Coffee quality | Plan, inspect, clean, analyse and conclude | Coffee quality ratings |
 | **Homework 2** | Nobel Prizes | Missing values, visualization, outliers, correlation, insights | Nobel laureates |
 
@@ -55,6 +55,7 @@ By the end of the course, students can:
 ├── Session 5
 ├── Session 6
 ├── Session 7
+├── Session 8 (Final Exam)
 ```
 
 Each folder contains the material for that session or assignment: slides, notebooks or exercise sheets, and the data files needed to run them.
@@ -70,6 +71,7 @@ All datasets are real unless stated otherwise. Credits belong to their original 
 | Coffee quality ratings | Homework 1 | Quality reviews of coffee lots from the Coffee Quality Institute, shared through [TidyTuesday](https://github.com/rfordatascience/tidytuesday) |
 | Nobel Prize laureates | Homework 2 | Laureates from 1901 onward, by category, country and year |
 | [Adult Census Income](https://archive.ics.uci.edu/dataset/2/adult) | Session 7 | 1994 US census records from the UCI Machine Learning Repository |
+| Hotel booking demand | Session 8 | Bookings of two hotels in Portugal (Antonio, Almeida and Nunes, 2019), shared through TidyTuesday |
 
 ## Teaching approach and course policy
 
@@ -92,4 +94,4 @@ A certificate is awarded to students who reach the required overall score and th
 
 ## Author
 
-**Abdenacer Kerrouche**, instructor.
+**Abdenacer Kerrouche**, AI & Data Science Instructor.
